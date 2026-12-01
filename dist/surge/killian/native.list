@@ -2,7 +2,7 @@
 # 来源（按顺序）：source/usa-native.list；vendor/VPSDance/ai-proxy-rules/rules/surge/global.list
 # 许可证：MIT (VPSDance/ai-proxy-rules)（见 dist/surge/killian/NOTICE.md）
 # 剔除：无，剔除 0 条
-# 规则数：467
+# 规则数：469
 DOMAIN-SUFFIX,sardine.ai
 DOMAIN-SUFFIX,socure.io
 DOMAIN-SUFFIX,withpersona.com
@@ -464,6 +464,8 @@ DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,spacexsi.com
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,you.com
 DOMAIN-SUFFIX,youmind.ai
