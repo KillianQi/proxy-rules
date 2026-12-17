@@ -2,7 +2,7 @@
 # 来源（按顺序）：vendor/privacy-protection-tools/anti-AD/anti-ad-surge2.txt
 # 许可证：MIT (privacy-protection-tools/anti-AD)（见 dist/surge/killian/NOTICE.md）
 # 剔除：exclude/reject-allow.list，剔除 0 条
-# 规则数：102728
+# 规则数：102725
 .000491b06a.com
 .000dn.com
 .0013.cc
@@ -84411,15 +84411,12 @@
 .ai.m.taobao.com
 .ai.taobao.com
 .c-adash.m.taobao.com
-.click.mz.simba.taobao.com
-.click.tz.simba.taobao.com
 .dsp.simba.taobao.com
 .fav.simba.taobao.com
 .g.click.taobao.com
 .h-adashx4yt.ut.taobao.com
 .m-adash.m.taobao.com
 .m.simba.taobao.com
-.mclick.simba.taobao.com
 .nbsdk-baichuan.taobao.com
 .openjmacs.m.taobao.com
 .pindao.huoban.taobao.com
